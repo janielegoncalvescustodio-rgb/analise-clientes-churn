@@ -1,0 +1,4 @@
+﻿variavel,n,correlacao_pearson_com_churn,mediana_permaneceu,mediana_cancelou
+tenure,7043,-0.3522286701130767,38.0,10.0
+MonthlyCharges,7043,0.19335642223784644,64.42500000000001,79.65
+TotalCharges,7032,-0.1994840835675643,1683.6,703.55

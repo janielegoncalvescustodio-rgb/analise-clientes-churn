@@ -1,0 +1,17 @@
+﻿variavel,categoria,clientes,cancelamentos,taxa_churn,taxa_churn_pct
+Contract,Month-to-month,3875,1655,0.4271,42.71
+Contract,One year,1473,166,0.1127,11.27
+Contract,Two year,1695,48,0.0283,2.83
+InternetService,DSL,2421,459,0.1896,18.96
+InternetService,Fiber optic,3096,1297,0.4189,41.89
+InternetService,No,1526,113,0.074,7.4
+PaymentMethod,Bank transfer (automatic),1544,258,0.1671,16.71
+PaymentMethod,Credit card (automatic),1522,232,0.1524,15.24
+PaymentMethod,Electronic check,2365,1071,0.4529,45.29
+PaymentMethod,Mailed check,1612,308,0.1911,19.11
+TechSupport,No,3473,1446,0.4164,41.64
+TechSupport,No internet service,1526,113,0.074,7.4
+TechSupport,Yes,2044,310,0.1517,15.17
+OnlineSecurity,No,3498,1461,0.4177,41.77
+OnlineSecurity,No internet service,1526,113,0.074,7.4
+OnlineSecurity,Yes,2019,295,0.1461,14.61
